@@ -45,7 +45,7 @@
     "react": "^18 || ^19"
   },
   "devDependencies": {
-    "@types/react": "^19.2.15",
+    "@types/react": "^19.3.3",
     "@unblocks/eslint-config": "*",
     "@unblocks/jest-presets": "*",
     "@unblocks/types": "*",
