@@ -34,7 +34,7 @@
     "webpack": "^5.113.0"
   },
   "optionalDependencies": {
-    "@oxc-parser/binding-linux-x64-gnu": "0.161.0",
+    "@oxc-parser/binding-linux-x64-gnu": "0.162.0",
     "@oxc-resolver/binding-linux-x64-gnu": "11.25.0"
   }
 }
