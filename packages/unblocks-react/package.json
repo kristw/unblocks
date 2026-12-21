@@ -41,7 +41,7 @@
     "@unblocks/registry": "^1.0.4"
   },
   "devDependencies": {
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@unblocks/eslint-config": "*",
     "@unblocks/jest-presets": "*",
     "@unblocks/typescript-config": "*",
